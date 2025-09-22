@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Personal Profile</title>
+  <style>
+    /* General styles */
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      padding: 0;
+      background: #f4f4f4;
+    }
+
+    /* Navigation bar */
+    nav {
+      background: #333;
+      padding: 15px;
+      text-align: center;
+    }
+    nav a {
+      color: white;
+      text-decoration: none;
+      margin: 0 20px;
+      font-size: 18px;
+    }
+    nav a:hover {
+      color: yellow;
+    }
+
+    /* Header section */
+    header {
+      text-align: center;
+      padding: 40px 20px;
+    }
+    header img {
+      width: 150px;
+      height: 150px;
+      border-radius: 50%; /* round image */
+      box-shadow: 0px 0px 10px gray;
+    }
+    header h1 {
+      margin-top: 15px;
+      color: #333;
+    }
+    header p {
+      color: #555;
+      max-width: 600px;
+      margin: 10px auto;
+    }
+
+    /* About section */
+    .about {
+      background: white;
+      padding: 30px;
+      margin: 20px;
+      border-radius: 8px;
+      box-shadow: 0 0 10px rgba(0,0,0,0.1);
+    }
+
+    .about h2 {
+      color: #333;
+    }
+
+    /* Skills table */
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      margin-top: 15px;
+    }
+    table, th, td {
+      border: 1px solid #ccc;
+      text-align: center;
+      padding: 8px;
+    }
+
+    /* Contact form */
+    .contact {
+      background: white;
+      padding: 30px;
+      margin: 20px;
+      border-radius: 8px;
+      box-shadow: 0 0 10px rgba(0,0,0,0.1);
+    }
+    .contact h2 {
+      color: #333;
+    }
+    .contact input, 
+    .contact textarea {
+      width: 100%;
+      padding: 10px;
+      margin: 10px 0;
+      border-radius: 5px;
+      border: 1px solid #ccc;
+    }
+    .contact button {
+      background: #333;
+      color: white;
+      padding: 10px 20px;
+      border: none;
+      border-radius: 5px;
+      cursor: pointer;
+    }
+    .contact button:hover {
+      background: green;
+    }
+
+    /* Footer */
+    footer {
+      text-align: center;
+      padding: 15px;
+      background: #333;
+      color: white;
+      margin-top: 20px;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Navigation -->
+  <nav>
+    <a href="#home">Home</a>
+    <a href="#about">About</a>
+    <a href="#contact">Contact</a>
+  </nav>
+
+  <!-- Header -->
+  <header id="home">
+    <img src="profile.jpg" alt="Profile Picture">
+    <h1>Your Name</h1>
+    <p>Hello! I’m learning web development. This is my first basic profile website using only HTML and CSS.</p>
+  </header>
+
+  <!-- About section -->
+  <section class="about" id="about">
+    <h2>About Me</h2>
+    <h3>Hobbies:</h3>
+    <ul>
+      <li>Reading</li>
+      <li>Coding</li>
+      <li>Playing Games</li>
+    </ul>
+
+    <h3>Skills:</h3>
+    <table>
+      <tr>
+        <th>Skill</th>
+        <th>Level</th>
+      </tr>
+      <tr>
+        <td>HTML</td>
+        <td>Beginner</td>
+      </tr>
+      <tr>
+        <td>CSS</td>
+        <td>Beginner</td>
+      </tr>
+      <tr>
+        <td>Drawing</td>
+        <td>Intermediate</td>
+      </tr>
+    </table>
+  </section>
+
+  <!-- Contact section -->
+  <section class="contact" id="contact">
+    <h2>Contact Me</h2>
+    <form>
+      <input type="text" placeholder="Your Name" required>
+      <input type="email" placeholder="Your Email" required>
+      <textarea rows="5" placeholder="Your Message"></textarea>
+      <button type="submit">Send</button>
+    </form>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    © Your Name, 2025
+  </footer>
+
+</body>
+</html>
